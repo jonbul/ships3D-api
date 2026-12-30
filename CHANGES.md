@@ -1,5 +1,12 @@
 CHANGES
 =======
+Version 0.10.1 - 2026-12-30
+------------------
+Security updates; the game doesn't change.
+
+- Go 1.26.12, and golang.org/x/crypto, net, text, sys and sync, compress and
+  quic-go updated: `govulncheck` goes from 29 known flaws to none.
+
 Version 0.10.0 - 2026-10-28
 ------------------
 Shaking off missiles, for ships-vue-3d 0.11.0.
